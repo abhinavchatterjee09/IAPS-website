@@ -1,0 +1,443 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IAPS Academy, Biswanath</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: #88a7d4;
+            color: #333;
+            scroll-behavior: smooth;
+        }
+        /* Header */
+        
+        header {
+            background: linear-gradient(90deg, #1a24e1c9, #8f94fb);
+            padding: 15px;
+            text-align: center;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+        }
+        
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 15px;
+            font-weight: 500;
+            transition: color 0.3s ease;
+        }
+        
+        nav a:hover {
+            color: #ffd86f;
+        }
+        /* Slider */
+        
+        .slider {
+            width: 100%;
+            height: 400px;
+            position: relative;
+            overflow: hidden;
+            border-bottom: 5px solid #4e54c8;
+        }
+        
+        .slides {
+            position: relative;
+            height: 100%;
+            width: 100%;
+            display: flex;
+            transition: transform 0.8s ease-in-out;
+        }
+        
+        .slide {
+            min-width: 100%;
+            height: 100%;
+            position: relative;
+        }
+        
+        .slide img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+        
+        .slide-text {
+            position: absolute;
+            bottom: 40px;
+            left: 50%;
+            transform: translateX(-50%);
+            background: rgba(0, 0, 0, 0.5);
+            padding: 12px 25px;
+            border-radius: 6px;
+            color: white;
+            font-size: 1.8rem;
+            font-weight: 600;
+            text-align: center;
+            max-width: 90%;
+        }
+        /* Navigation Dots */
+        
+        .navigation {
+            position: absolute;
+            bottom: 15px;
+            left: 50%;
+            transform: translateX(-50%);
+            display: flex;
+            z-index: 10;
+        }
+        
+        .bar {
+            width: 12px;
+            height: 12px;
+            border-radius: 50%;
+            background: rgba(255, 255, 255, 0.5);
+            margin: 0 5px;
+            cursor: pointer;
+            transition: background 0.3s;
+        }
+        
+        .bar.active {
+            background: #ffd86f;
+        }
+        /* Sections */
+        
+        section {
+            padding: 60px 10%;
+        }
+        
+        h2 {
+            text-align: center;
+            color: #4e54c8;
+            font-size: 2rem;
+        }
+        /* Courses */
+        
+        .courses {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 25px;
+            margin-top: 30px;
+        }
+        
+        .course {
+            background: white;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 3px 8px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            text-align: center;
+            font-weight: 500;
+        }
+        
+        .course:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15);
+        }
+        /* Form */
+        
+        form {
+            background: white;
+            padding: 25px;
+            border-radius: 8px;
+            box-shadow: 0 3px 8px rgba(0, 0, 0, 0.1);
+            display: grid;
+            gap: 15px;
+        }
+        
+        input,
+        select,
+        textarea,
+        button {
+            padding: 10px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+            width: 100%;
+            font-size: 1rem;
+        }
+        
+        button {
+            background: #4e54c8;
+            color: white;
+            border: none;
+            cursor: pointer;
+            font-weight: bold;
+            transition: background 0.3s ease;
+        }
+        
+        button:hover {
+            background: #343a8f;
+        }
+        /* Contact */
+        
+        #contact p {
+            text-align: center;
+            font-size: 1.1rem;
+            color: #444;
+        }
+        /* Footer */
+        
+        footer {
+            background: #222;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            font-size: 0.9rem;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <div class="logo">
+            <img src="download (15).jpeg" alt="IAPS ACADEMY, Biswanath">
+        </div>
+        <nav>
+            <a href="#courses">Courses</a>
+            <a href="#admission">Admission</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <!-- Hero with Slide Auto-Slider -->
+    <div class="slider">
+        <div class="slides">
+            <div class="slide">
+                <img src="IMG-20250812-WA0001.jpg" alt="">
+                <div class="slide-text">Welcome to IAPS Academy, Biswanath</div>
+            </div>
+            <div class="slide">
+                <img src="IMG-20250812-WA0002.jpg" alt="">
+                <div class="slide-text">Quality Education with Expert Faculty</div>
+            </div>
+            <div class="slide">
+                <img src="IMG-20250812-WA0003.jpg" alt="">
+                <div class="slide-text">Your Future Starts Here</div>
+            </div>
+            <div class="slide">
+                <img src="IMG-20250812-WA0004.jpg" alt="">
+                <div class="slide-text">State-of-the-Art Facilities</div>
+            </div>
+            <div class="slide">
+                <img src="IMG-20250812-WA0005.jpg" alt="">
+                <div class="slide-text">Hands-On Practical Training</div>
+            </div>
+            <div class="slide">
+                <img src="IMG-20250812-WA0006.jpg" alt="">
+                <div class="slide-text">Enroll Now & Build Your Future</div>
+            </div>
+        </div>
+
+        <!-- Navigation Dots -->
+        <div class="navigation">
+            <div class="bar active" onclick="goToSlide(0)"></div>
+            <div class="bar" onclick="goToSlide(1)"></div>
+            <div class="bar" onclick="goToSlide(2)"></div>
+            <div class="bar" onclick="goToSlide(3)"></div>
+            <div class="bar" onclick="goToSlide(4)"></div>
+            <div class="bar" onclick="goToSlide(5)"></div>
+        </div>
+    </div>
+
+    <section id="courses">
+        <h2>Courses Offered</h2>
+        <div class="courses">
+            <div class="course"><b>PGDCA</b><br>1 Year - ₹18,000</div>
+            <div class="course"><b>ADCA</b><br>1 Year - ₹15,000</div>
+            <div class="course"><b>DCA</b><br>6 Months - ₹12,000</div>
+            <div class="course"><b>Web Development</b><br>6 Months - ₹15,000</div>
+            <div class="course"><b>App Development</b><br>6 Months - ₹16,000</div>
+            <div class="course"><b>AI & Data Science</b><br>1 Year - ₹20,000</div>
+        </div>
+    </section>
+
+    <section id="admission">
+        <h2>Admission Form</h2>
+        <form id="myForm">
+            <input type="text" placeholder="First Name" required>
+            <input type="text" placeholder="Last Name" required>
+            <input type="text" placeholder="Father's Name" required>
+            <textarea placeholder="Permanent Address" required></textarea>
+            <input type="text" placeholder="District" required>
+            <input type="text" placeholder="State" required>
+            <input type="tel" placeholder="Phone Number" required>
+            <select required>
+            <option value="">Select Course Applied For</option>
+            <option>PGDCA (₹18,000)</option>
+            <option>ADCA (₹15,000)</option>
+            <option>DCA (₹12,000)</option>
+            <option>Web Development (₹15,000)</option>
+            <option>App Development (₹16,000)</option>
+            <option>AI & Data Science (₹20,000)</option>
+        </select>
+            <input type="text" placeholder="Occupation">
+            <input type="text" placeholder="Training Center Name">
+            <select required>
+            <option value="">Select Gender</option>
+            <option>Male</option>
+            <option>Female</option>
+            <option>Other</option>
+        </select>
+            <input type="email" placeholder="Email" required>
+            <select required>
+            <option value="">Select Caste</option>
+            <option>General</option>
+            <option>OBC</option>
+            <option>SC</option>
+            <option>ST</option>
+            <option>Other</option>
+        </select>
+            <input type="text" placeholder="Date of Birth">
+            <select>
+            <option value="">Select Religion</option>
+            <option>Hindu</option>
+            <option>Muslim</option>
+            <option>Christian</option>
+            <option>Sikh</option>
+            <option>Buddhist</option>
+            <option>Jain</option>
+            <option>Other</option>
+        </select>
+            <select required>
+            <option value="">Select Education Qualification</option>
+            <option>10th Pass</option>
+            <option>12th Pass</option>
+            <option>Graduate</option>
+            <option>Postgraduate</option>
+            <option>Diploma</option>
+        </select>
+            <select required>
+            <option value="">Select Working Experience</option>
+            <option>None</option>
+            <option>1-2 Years</option>
+            <option>3-5 Years</option>
+            <option>5+ Years</option>
+        </select>
+            <select required>
+            <option value="">Previous Skill Course Attended</option>
+            <option>None</option>
+            <option>Basic Computer Course</option>
+            <option>DCA</option>
+            <option>ADCA</option>
+            <option>Web Development</option>
+            <option>Other</option>
+        </select>
+            <input type="text" placeholder="Aadhaar Card Number">
+            <input type="text" placeholder="PAN Card Number">
+            <button type="submit">Submit Application</button>
+        </form>
+    </section>
+
+    <section id="contact">
+        <h2>Contact Us</h2>
+        <p>📍 IAPS Academy, Main Road, Biswanath, Assam, India - 784176</p>
+        <p>📞 +91 9876543210</p>
+        <p>📧 info@iapsacademybiswanath.edu.in</p>
+    </section>
+
+    <footer>
+        &copy; 2025 IAPS Academy, Biswanath. All Rights Reserved.
+    </footer>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            const slidesContainer = document.querySelector('.slides');
+            const slides = document.querySelectorAll('.slide');
+            const dots = document.querySelectorAll('.bar');
+            let currentIndex = 0;
+            let slideInterval;
+            const slideCount = slides.length;
+
+            // Initialize slider
+            function initSlider() {
+                // Set initial position
+                updateSlidePosition();
+
+                // Start auto-sliding
+                startAutoSlide();
+
+                // Add click events to dots
+                dots.forEach((dot, index) => {
+                    dot.addEventListener('click', () => {
+                        goToSlide(index);
+                    });
+                });
+
+                // Pause on hover
+                const slider = document.querySelector('.slider');
+                slider.addEventListener('mouseenter', pauseAutoSlide);
+                slider.addEventListener('mouseleave', startAutoSlide);
+            }
+
+            // Update slide position based on currentIndex
+            function updateSlidePosition() {
+                slidesContainer.style.transform = `translateX(-${currentIndex * 100}%)`;
+
+                // Update active dot
+                dots.forEach((dot, index) => {
+                    dot.classList.toggle('active', index === currentIndex);
+                });
+            }
+
+            // Go to specific slide
+            function goToSlide(index) {
+                currentIndex = index;
+                updateSlidePosition();
+                resetAutoSlide();
+            }
+
+            // Next slide
+            function nextSlide() {
+                currentIndex = (currentIndex + 1) % slideCount;
+                updateSlidePosition();
+            }
+
+            // Previous slide (not used in auto-slide but available if needed)
+            function prevSlide() {
+                currentIndex = (currentIndex - 1 + slideCount) % slideCount;
+                updateSlidePosition();
+            }
+
+            // Auto-slide functions
+            function startAutoSlide() {
+                slideInterval = setInterval(nextSlide, 2000); // Change every 2 seconds
+            }
+
+            function pauseAutoSlide() {
+                clearInterval(slideInterval);
+            }
+
+            function resetAutoSlide() {
+                pauseAutoSlide();
+                startAutoSlide();
+            }
+
+            // Initialize the slider
+            initSlider();
+
+            // Form handling
+            document.getElementById("myForm").addEventListener("submit", function(event) {
+                event.preventDefault(); // Prevent form from refreshing the page
+
+                const inputs = this.querySelectorAll("input, select, textarea");
+                let result = "Form Submitted Successfully!\n\n";
+
+                inputs.forEach(input => {
+                    const label = input.placeholder || input.name || input.id || "Field";
+                    const value = input.value.trim();
+                    if (value) {
+                        result += `${label}: ${value}\n`;
+                    }
+                });
+
+                alert(result); // Show data in alert
+                this.reset(); // Optional: Reset form after submission
+            });
+        });
+    </script>
+
+</body>
+
+</html>
